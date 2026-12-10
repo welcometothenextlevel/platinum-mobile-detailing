@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
 <link rel="preload" as="image" href="./img/exterior-after-640.webp" imagesrcset="./img/exterior-after-640.webp 640w, ./img/exterior-after-1080.webp 1080w" imagesizes="(min-width: 1024px) 46vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="./css/style.css?v=3">
+<link rel="stylesheet" href="./css/style.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
 
 <script type="application/ld+json">
@@ -49,9 +49,9 @@
     "@type": "OfferCatalog",
     "name": "Mobile detailing services",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Interior Detail", "serviceType": "Mobile interior car detailing"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Exterior Detail", "serviceType": "Mobile exterior car detailing"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Full Detail", "serviceType": "Mobile interior and exterior car detailing"}}
+      {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 100, "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Interior Detail", "serviceType": "Mobile interior car detailing"}},
+      {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 100, "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Exterior Detail", "serviceType": "Mobile exterior car detailing"}},
+      {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 225, "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Full Detail", "serviceType": "Mobile interior and exterior car detailing"}}
     ]
   }
 }
@@ -182,7 +182,7 @@
         <article class="service reveal">
           <div class="service-top">
             <h3>Interior Detail</h3>
-            <p class="price">[PRICE]</p>
+            <p class="price"><span class="price-from">From</span> $100</p>
           </div>
           <p class="service-lead">A deep clean of the cabin, from the floor up.</p>
           <ul class="includes">
@@ -196,7 +196,7 @@
         <article class="service reveal">
           <div class="service-top">
             <h3>Exterior Detail</h3>
-            <p class="price">[PRICE]</p>
+            <p class="price"><span class="price-from">From</span> $100</p>
           </div>
           <p class="service-lead">A careful wash of the outside, wheels included.</p>
           <ul class="includes">
@@ -209,18 +209,18 @@
         <article class="service service-full reveal">
           <div class="service-top">
             <h3>Full Detail</h3>
-            <p class="price">[PRICE]</p>
+            <p class="price"><span class="price-from">From</span> $225</p>
           </div>
           <p class="service-lead">The complete inside-and-out detail.</p>
           <ul class="includes">
             <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Everything in the Interior Detail</li>
             <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Everything in the Exterior Detail</li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>One visit, one price</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Inside and out in one visit</li>
           </ul>
           <a class="service-cta" href="#quote" data-service="Full Detail">Get a quote for this <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </article>
       </div>
-      <p class="price-note"><strong>About pricing:</strong> the final price depends on your vehicle's size and condition. Send us your vehicle and we'll confirm the price before you book.</p>
+      <p class="price-note"><strong>These are base prices.</strong> The final price can change depending on how soiled your vehicle is. Text us a photo and we'll confirm the price before we start.</p>
     </div>
   </section>
 
@@ -357,7 +357,7 @@
             <svg class="ico ico-lg" aria-hidden="true"><use href="#i-tag"/></svg>
             <div>
               <h3>Fair prices</h3>
-              <p>Clear prices, adjusted only for your vehicle's size and condition. You know the price before we start.</p>
+              <p>Clear base prices, adjusted only for how soiled your vehicle is. You know the price before we start.</p>
             </div>
           </li>
         </ul>
@@ -525,6 +525,6 @@
   </div>
 </dialog>
 
-<script src="./js/main.js?v=3" defer></script>
+<script src="./js/main.js?v=4" defer></script>
 </body>
 </html>

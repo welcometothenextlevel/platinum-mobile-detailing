@@ -41,10 +41,13 @@ All 19 photos are his. They all show one black Ram pickup. EXIF data was strippe
 
 | What | Where | Note |
 |---|---|---|
-| Price of each service | `index.html`, the three `<p class="price">[PRICE]</p>` | e.g. `$150` or `From $150`. Also add `"price"` and `"priceCurrency": "USD"` to each Offer in the JSON-LD if you want prices in search results. |
 | Service list | `index.html` `#services` cards, the `<select id="f-service">` options, the JSON-LD `OfferCatalog` | The three services (Interior, Exterior, Full Detail) come from his Facebook post, not from a price list. Rename, add or remove to match his real list. Keep all three places the same. |
 | What each service includes | the `<ul class="includes">` lists | Written from what his photos show (wheels, wheel wells, floors, dash, door panels, seats, foam wash). Confirm with him. |
 | Nearby towns | hero, service area, FAQ, JSON-LD `areaServed` | The site says "Cedar Key, FL and nearby areas". Add real town names once he confirms them (good for SEO too). |
+
+## Prices
+
+From the client (Dec 2026): Interior $100, Exterior $100, Full Detail (in and out) $225. These are base prices; the final price depends on how soiled the vehicle is, and the site says so under the cards. The JSON-LD Offers carry them as `minPrice`.
 
 ## Things to know
 

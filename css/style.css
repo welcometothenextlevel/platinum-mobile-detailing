@@ -189,6 +189,8 @@ h3 { font-size: 1.45rem; }
 .service-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--line-light); padding-bottom: 14px; margin-bottom: 14px; }
 .service-top h3 { margin: 0; font-size: 1.6rem; }
 .price { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.6rem; color: var(--accent-dark); white-space: nowrap; }
+.price-from { font-family: var(--body); font-weight: 500; font-size: .8rem; letter-spacing: .02em; color: var(--muted-dark); margin-right: 2px; }
+.service-full .price-from { color: var(--silver); }
 .service-lead { color: var(--muted-dark); }
 .includes { display: grid; gap: 10px; margin-bottom: 22px; }
 .includes li { display: flex; gap: 10px; align-items: flex-start; }
