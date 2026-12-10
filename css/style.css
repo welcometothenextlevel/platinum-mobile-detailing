@@ -100,7 +100,7 @@ h3 { font-size: 1.45rem; }
 }
 .header-row { display: flex; align-items: center; gap: 12px; height: var(--header-h); }
 .brand { display: flex; align-items: center; text-decoration: none; margin-right: auto; min-height: 44px; color: var(--platinum); }
-.logo { display: block; fill: currentColor; }
+.logo { display: block; fill: #e6e9ec; }
 .logo-header { width: 148px; height: auto; }
 .logo-footer { width: 220px; height: auto; color: var(--platinum); margin-bottom: 18px; }
 
