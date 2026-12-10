@@ -99,11 +99,10 @@ h3 { font-size: 1.45rem; }
   border-bottom: 1px solid var(--line);
 }
 .header-row { display: flex; align-items: center; gap: 12px; height: var(--header-h); }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; min-height: 44px; }
-.brand-mark { width: 44px; height: 20px; flex: none; fill: none; stroke: var(--platinum); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-name { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--white); }
-.brand-sub { font-size: 0.72rem; letter-spacing: 0.06em; color: var(--silver); margin-top: 4px; }
+.brand { display: flex; align-items: center; text-decoration: none; margin-right: auto; min-height: 44px; color: var(--platinum); }
+.logo { display: block; fill: currentColor; }
+.logo-header { width: 148px; height: auto; }
+.logo-footer { width: 220px; height: auto; color: var(--platinum); margin-bottom: 18px; }
 
 .nav { display: none; }
 .btn-call { min-height: 44px; padding: 8px 14px; background: var(--platinum); color: var(--ink); }
@@ -326,7 +325,7 @@ h3 { font-size: 1.45rem; }
 /* Footer */
 .site-footer { background: var(--ink); color: var(--silver); padding: 44px 0 28px; font-size: 0.95rem; }
 .footer-grid { display: grid; gap: 24px; }
-.f-name { font-family: var(--display); font-size: 1.4rem; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+.f-name { font-family: var(--display); font-size: 1.2rem; font-weight: 600; color: var(--white); margin-bottom: 4px; }
 .f-list { display: grid; gap: 4px; }
 .f-list li { display: flex; align-items: center; gap: 10px; min-height: 44px; flex-wrap: wrap; }
 .f-list .ico { width: 18px; height: 18px; color: var(--accent); }
@@ -381,6 +380,10 @@ body.lb-open { overflow: hidden; }
 }
 
 /* ---------- 600+ ---------- */
+@media (min-width: 390px) {
+  .logo-header { width: 166px; }
+}
+
 @media (min-width: 600px) {
   :root { --gutter: 28px; }
   .form { grid-template-columns: 1fr 1fr; padding: 32px 28px; }
@@ -394,6 +397,7 @@ body.lb-open { overflow: hidden; }
 /* ---------- 768+ ---------- */
 @media (min-width: 768px) {
   .btn-call .call-long { display: inline; }
+  .logo-header { width: 190px; }
   .btn-call .call-short { display: none; }
   .hero-media { margin: 0; }
   .hero-media figcaption { left: 14px; }
@@ -423,6 +427,7 @@ body.lb-open { overflow: hidden; }
   body { padding-bottom: 0; }
   .dock { display: none; }
   .menu-btn { display: none; }
+  .logo-header { width: 224px; }
   .nav { display: flex; gap: 4px; margin-right: 12px; }
   .nav a {
     display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
