@@ -232,6 +232,20 @@ h3 { font-size: 1.45rem; }
 .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
 .g-wide { grid-column: span 2; }
 .g-wide img { aspect-ratio: 4 / 3; object-position: 50% 70%; }
+/* More vehicles: one block per car. Phones: big lead photo + swipe strip. 768+: lead 2x2 in a 3-col grid. */
+.sub-title-gap { margin-top: 56px; }
+.cars { display: grid; gap: 40px; }
+.car-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 12px; }
+.car-head h4 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.15; color: var(--white); }
+.car-head p { margin: 0; color: var(--silver); font-size: 0.9rem; white-space: nowrap; }
+.car-lead { width: 100%; }
+.car-lead img { aspect-ratio: 4 / 5; }
+.car-strip {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(42%, 1fr); gap: 4px; margin-top: 4px;
+  overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
+}
+.car-strip::-webkit-scrollbar { display: none; }
+.car-strip .shot { scroll-snap-align: start; }
 .work-cta { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
 .work-cta p { margin: 0; font-family: var(--display); font-size: 1.6rem; color: var(--white); }
 
@@ -411,6 +425,13 @@ body.lb-open { overflow: hidden; }
   .services { grid-template-columns: 1fr 1fr; }
   .service-full { grid-column: 1 / -1; }
   .pairs { grid-template-columns: 1fr 1fr; gap: 40px 24px; }
+  .car-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .car-strip { display: contents; }
+  .car-lead { grid-column: span 2; grid-row: span 2; }
+  .car-lead, .car-span2 { contain: size; } /* row heights come from the 3:4 thumbs, not these */
+  .car-lead img, .car-span2 img { aspect-ratio: auto; height: 100%; }
+  .car-span2 { grid-column: span 2; }
+  .car-span2 img { object-position: 50% 72%; }
   .area-grid { grid-template-columns: 0.9fr 1.1fr; align-items: center; gap: 48px; }
   .why-grid { grid-template-columns: 1.3fr 0.7fr; align-items: start; gap: 56px; }
   .why-media { position: sticky; top: calc(var(--header-h) + 24px); }
@@ -440,6 +461,7 @@ body.lb-open { overflow: hidden; }
 
 /* ---------- 1024+ ---------- */
 @media (min-width: 1024px) {
+  .cars { grid-template-columns: 1fr 1fr; gap: 56px 32px; align-items: start; }
   :root { --gutter: 40px; }
   .hero { padding: 56px 0 64px; }
   .steps-section { padding-top: 80px; }

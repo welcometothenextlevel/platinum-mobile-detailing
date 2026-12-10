@@ -37,6 +37,8 @@ From his Facebook page (screenshot in the client folder, 10 Dec 2026):
 
 All 19 photos are his. They all show one black Ram pickup. EXIF data was stripped; the originals had none anyway.
 
+20 more photos were added on 2026-12-10 (sent by him through the agency): a Subaru Forester, a Ford F-150 Platinum, a Chevrolet Tahoe High Country and a Chevrolet Corvette, shown under "More vehicles we've detailed" (`.cars` in `#work`). They are after-only shots. Before publishing, these were removed: the Forester's rear plate and a bumper sticker, a house sign and two house numbers (Tahoe and F-150 driveways), a disabled-parking placard (blurred in two Tahoe windshield shots, cropped out of the Tahoe cabin shot), and a partial house number reflected in the F-150 door glass. The captions don't say where each car was detailed, because the photos don't show it. "Inside and out" and "Exterior" describe what the photos show, not which package the customer bought.
+
 ## Placeholders still to fill
 
 | What | Where | Note |
